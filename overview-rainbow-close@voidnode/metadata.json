@@ -1,0 +1,7 @@
+{
+  "uuid": "overview-rainbow-close@voidnode",
+  "name": "Rainbow Overview Close Button",
+  "description": "Show animated rainbow close buttons on the active workspace in Activities.",
+  "shell-version": ["51"],
+  "version": 2
+}

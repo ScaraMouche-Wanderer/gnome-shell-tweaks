@@ -1,0 +1,7 @@
+{
+  "uuid": "web-app-search-first@voidnode",
+  "name": "Web Apps First in Search",
+  "description": "Show matching Brave and browser-installed web apps before native applications in overview search.",
+  "shell-version": ["51"],
+  "version": 2
+}
